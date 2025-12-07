@@ -1,0 +1,173 @@
+/* --- Général --- */
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.7;
+  background-color: #f8f9fa;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+h1, h2 {
+  font-weight: 700;
+}
+
+h2 {
+  color: #1a1a1a;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* --- Navbar --- */
+.navbar {
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #ff6600 !important;
+}
+
+/* --- Section Héros --- */
+.hero {
+  background-image: url('images/hero-voyage.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero div {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  text-shadow: 3px 3px 8px rgba(0,0,0,0.5);
+}
+
+.hero p {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+.hero .btn {
+  background-color: #ff6600;
+  color: white;
+  font-size: 1.2rem;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.hero .btn:hover {
+  background-color: #e65c00;
+  transform: translateY(-3px);
+}
+
+/* --- Cartes Destinations --- */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+}
+
+.card-title {
+  color: #ff6600;
+  font-weight: 600;
+}
+
+/* --- Accordéon Circuits --- */
+.accordion-button {
+  background-color: #1a1a1a;
+  color: white;
+  font-weight: 600;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #333333;
+}
+
+.accordion-body {
+  background-color: #f0f0f0;
+  border-radius: 0 0 10px 10px;
+}
+
+/* --- Formulaire Contact --- */
+form label {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+form input, form textarea {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 0.8rem;
+  transition: 0.3s;
+}
+
+form input:focus, form textarea:focus {
+  border-color: #ff6600;
+  box-shadow: 0 0 8px rgba(255,102,0,0.3);
+  outline: none;
+}
+
+form .btn {
+  background-color: #ff6600;
+  border: none;
+  font-weight: bold;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+form .btn:hover {
+  background-color: #e65c00;
+  transform: translateY(-3px);
+}
+
+/* --- Pied de page --- */
+footer {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 2rem 0;
+}
+
+footer a {
+  color: #ff6600;
+  margin: 0 0.5rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  color: #ffa500;
+  text-decoration: underline;
+}
